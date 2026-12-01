@@ -1,4 +1,4 @@
-# oimr 24/11/26 o
+# oimr 01/12/26 o
 netlify.app
 69b93a177574a0159f27d713--stirring-kashata-e47ee4.netlify.app
 pitonesferrite.com.ar
@@ -45,6 +45,7 @@ fairviewstatutelaw.com
 farmaciamorelli.com
 flowcode.com
 gaofulsieving.com
+geotargetly.com
 glamtex.com
 storage.googleapis.com
 helvador.com
@@ -151,6 +152,7 @@ daumcdn.net
 t1.daumcdn.net
 ad.doubleclick.net
 adclick.g.doubleclick.net
+gtly.net
 ipv64.net
 summ-up-check.ipv64.net
 secureserver.net
@@ -165,6 +167,8 @@ s102.servername.online
 ig-byd.org
 scanned.page
 hardgaz.pl
+sptgroupspe.pro
+netlfix-billing.sptgroupspe.pro
 startnow.quest
 srv247888.hoster-test.ru
 vgkh.ru
