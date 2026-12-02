@@ -1,4 +1,4 @@
-# oimr 01/12/26 o
+# oimr 02/12/26 o
 netlify.app
 69b93a177574a0159f27d713--stirring-kashata-e47ee4.netlify.app
 pitonesferrite.com.ar
@@ -104,6 +104,8 @@ auth-ver1s.de
 gesundsuppen.de
 regalsozius.de
 edgeone.dev  # wp-admin-user1-msvoicemail-chameleon.edgeone.dev/
+inf230-dpdjcfgxtzp2.edgeone.dev
+pub-efb5d5e7733742aaad2ede28eaa63491.r2.dev
 workers.dev
 ucv83uhaoj.13835f21bccb0c50d8e5401c.workers.dev
 v0s6eeiy33.alt-bq-4o27qr9a.workers.dev
