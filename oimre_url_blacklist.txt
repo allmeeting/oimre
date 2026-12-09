@@ -1,4 +1,4 @@
-# oimr 02/12/26 o
+# oimr 09/12/26 o
 netlify.app
 69b93a177574a0159f27d713--stirring-kashata-e47ee4.netlify.app
 pitonesferrite.com.ar
@@ -50,6 +50,7 @@ glamtex.com
 storage.googleapis.com
 helvador.com
 homeglassrepairguys.com
+huntleighe.com  # vocycgfvka.huntleighe.com
 ihavetech.com
 url.ihavetech.com
 labelbaladigcrelaoud.jdevcloud.com
@@ -77,6 +78,7 @@ publuu.com
 recentworkcode.com
 santanagrey.com
 safe.securesiteshield.com
+arcacantabria-my.sharepoint.com
 escuelaramonycajal-my.sharepoint.com
 softonic.com
 post.spmailt.com
