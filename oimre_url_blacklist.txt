@@ -1,6 +1,5 @@
-# oimr 10/12/26 h
+# oimr 11/12/26 h
 netlify.app
-69b93a177574a0159f27d713--stirring-kashata-e47ee4.netlify.app
 pitonesferrite.com.ar
 climbwest.com.au
 belitlle.biz
@@ -13,7 +12,6 @@ updatenow.click
 ifile.cloud
 analytics.oneam.cloud
 fromsmash.co  # download.us-east-1.fromsmash.co
-download.us-east-1.fromsmash.co
 allprofessionalmovers.com
 alpamorlogistica.com
 cadiiik-136468712784-eu-central-1-an.s3.eu-central-1.amazonaws.com
@@ -30,7 +28,6 @@ beyondtrust.com
 auth.bitsstak.com
 breakingpandora.com
 btxkorea.com
-witty.btxkorea.com
 budtenderpharmdispensary.com
 canarytokens.com
 chase.com
@@ -54,7 +51,6 @@ helvador.com
 homeglassrepairguys.com
 huntleighe.com  # vocycgfvka.huntleighe.com
 ihavetech.com
-url.ihavetech.com
 labelbaladigcrelaoud.jdevcloud.com
 jialeicn.com
 latestelectronicsonline.com
@@ -72,7 +68,6 @@ obh.ovnhe.com
 email.notify.parcelpanel.com
 file.pdfizersoft.com
 hosted.phplist.com
-oxet1999.hosted.phplist.com
 portalserviceweb.com  # hypeservices.portalserviceweb.com
 postprocesser.com
 prizes777.com
@@ -99,10 +94,8 @@ static-obligations-baths-carnival.trycloudflare.com
 watches-omaha-partnerships-median.trycloudflare.com
 vtiger.com
 wiresguard.com
-api.wiresguard.com
 denissehernandez6.wixsite.com
 wps.com
-it.wps.com
 wtrck.com
 register.xshield.com
 account.renewals.courses
@@ -110,12 +103,8 @@ auth-ver1s.de
 gesundsuppen.de
 regalsozius.de
 edgeone.dev  # wp-admin-user1-msvoicemail-chameleon.edgeone.dev/
-inf230-dpdjcfgxtzp2.edgeone.dev
 pub-efb5d5e7733742aaad2ede28eaa63491.r2.dev
 workers.dev
-ucv83uhaoj.13835f21bccb0c50d8e5401c.workers.dev
-v0s6eeiy33.alt-bq-4o27qr9a.workers.dev
-pt-lures-73176f8b.p-2f98e49d.workers.dev
 authmanager.digital
 captchadetect.digital
 directaccessresolvenow.digital
@@ -144,7 +133,6 @@ e4ff301fc2.nxcli.io
 qrfy.io
 smart-talk.io
 systeme.io
-xodiyo9591.systeme.io
 fimargroups.it
 lacornacchiavienbussando.it
 page.link
@@ -155,17 +143,12 @@ linkrjb.me
 agenziaentrate.net
 8784387438743-h7cnghf2c5acfvf8.z02.azurefd.net
 daum.net
-mail.daum.net
-confirm.mail.daum.net
 daumcdn.net
-t1.daumcdn.net
 ad.doubleclick.net
 adclick.g.doubleclick.net
 gtly.net
 ipv64.net
-summ-up-check.ipv64.net
 secureserver.net
-146.205.178.68.host.secureserver.net
 ct.sendgrid.net
 eniolapodergreenconsulting-rbg23.appwrite.network
 vanillafinance.network
@@ -178,11 +161,9 @@ lencr.org
 scanned.page
 hardgaz.pl
 sptgroupspe.pro
-netlfix-billing.sptgroupspe.pro
 startnow.quest
 srv247888.hoster-test.ru
 vgkh.ru
-clients89.vgkh.ru
 kaido.run
 regul.rw
 xsnixc.sbs
