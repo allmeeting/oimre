@@ -1,186 +1,186 @@
-# oimr 11/12/26 h
-netlify.app
-pitonesferrite.com.ar
-climbwest.com.au
-belitlle.biz
-fourstarinternational.biz
-domodeclic.cc
-alfadi.cl
-it360.cl
-online.passp0rt.click
-updatenow.click
-ifile.cloud
-analytics.oneam.cloud
-fromsmash.co  # download.us-east-1.fromsmash.co
-allprofessionalmovers.com
-alpamorlogistica.com
-cadiiik-136468712784-eu-central-1-an.s3.eu-central-1.amazonaws.com
-s3.us-east-1.amazonaws.com
-s3.us-west-2.amazonaws.com
-area-clienti-aruba.auth-login-dashboard.com
-authfactures.com
-ovhcloud.authonsuccess.com
-avsvmcloud.com
-awsapprunner.com
-baways.com
-befitparadise.com
-beyondtrust.com
-auth.bitsstak.com
-breakingpandora.com
-btxkorea.com
-budtenderpharmdispensary.com
-canarytokens.com
-chase.com
-clientconnect91728.com
-clinicafatima.com
-cttseg.com
-dakarsecurity.com
-digitaloceanspaces.com
-docworkspace.com  # wps shit
-api.elasticamail.com
-evergreenfinacialsolution.com
-fairviewstatutelaw.com
-farmaciamorelli.com
-flowcode.com
-gaofulsieving.com
-geotargetly.com
-glamtex.com
-storage.googleapis.com
-helptocleanthis.com
-helvador.com
-homeglassrepairguys.com
-huntleighe.com  # vocycgfvka.huntleighe.com
-ihavetech.com
-labelbaladigcrelaoud.jdevcloud.com
-jialeicn.com
-latestelectronicsonline.com
-lituiop.com
-click.lttrck.com
-go.lumibricks.com
-maarifainvest.com
-mailtrkhub.com
-mbylnk.com
-mediafire.com
-jacarandas.monedra.com
-espoitpocamesosteam7d9f7.myclickfunnels.com
-web.opendrive.com
-obh.ovnhe.com
-email.notify.parcelpanel.com
-file.pdfizersoft.com
-hosted.phplist.com
-portalserviceweb.com  # hypeservices.portalserviceweb.com
-postprocesser.com
-prizes777.com
-przmuhendislik.com
-publuu.com
-recentworkcode.com
-santanagrey.com
-securehostsite.com
-safe.securesiteshield.com
-arcacantabria-my.sharepoint.com
-escuelaramonycajal-my.sharepoint.com
-softonic.com
-post.spmailt.com
-sueua.com
-sutergy.com
-syncromsp.com
-trullicasalina.com
-trustcloudpay.com  # safe.trustcloudpay.com
-links.truthsocial.com
-belly-thriller-chief-your.trycloudflare.com
-director-cu-papua-our.trycloudflare.com
-pretty-ebony-feeds-ericsson.trycloudflare.com
-static-obligations-baths-carnival.trycloudflare.com
-watches-omaha-partnerships-median.trycloudflare.com
-vtiger.com
-wiresguard.com
-denissehernandez6.wixsite.com
-wps.com
-wtrck.com
-register.xshield.com
-account.renewals.courses
-auth-ver1s.de
-gesundsuppen.de
-regalsozius.de
-edgeone.dev  # wp-admin-user1-msvoicemail-chameleon.edgeone.dev/
-pub-efb5d5e7733742aaad2ede28eaa63491.r2.dev
-workers.dev
-authmanager.digital
-captchadetect.digital
-directaccessresolvenow.digital
-protectzone.digital
-email.sequentials.digital
-de.apuestastenis.es
-150-euro.eu
-antreprenor.eu
-is.gd
-sina.ryzko.homes
-ragntbe.cloudaccess.host
-areasumup.sviluppo.host
-iverteh.hr
-securityprompt.icu
-stopsoriasis.co.il
-aruba-ufficiofatture.info
-comunicazionistaff.info
-#domini.comunicazionistaff.info
-leoprice.info
-access.magiclash.info
-anydeesk.ink
-appurl.io
-ipfs.io
-531c7fe952.nxcli.io
-e4ff301fc2.nxcli.io
-qrfy.io
-smart-talk.io
-systeme.io
-fimargroups.it
-lacornacchiavienbussando.it
-page.link
-opulent.living
-od.lk
-awstrack.me  # fv9bvq92.r.us-east-1.awstrack.me
-linkrjb.me
-agenziaentrate.net
-8784387438743-h7cnghf2c5acfvf8.z02.azurefd.net
-daum.net
-daumcdn.net
-ad.doubleclick.net
-adclick.g.doubleclick.net
-gtly.net
-ipv64.net
-secureserver.net
-ct.sendgrid.net
-eniolapodergreenconsulting-rbg23.appwrite.network
-vanillafinance.network
-help.elgris.nl
-api.gelukkigewinnaars.nl
-sh-cp1.lax2.servername.online
-s102.servername.online
-ig-byd.org
-lencr.org
-scanned.page
-hardgaz.pl
-sptgroupspe.pro
-startnow.quest
-srv247888.hoster-test.ru
-vgkh.ru
-kaido.run
-regul.rw
-xsnixc.sbs
-surge.sh
-kundienst.22slides.site
-cyon.site  # fojisemu.cyon.site
-eku-limburg.site
-hyper-system-service.site
-ing-areariservata.site
-webhook.site
-montgomerygroup.space
-sssb.go.th
-linkjar.to
-silveris.co.uk
-veepn.vip
-personalise.vu
-messaging.exchangers.world
-xn--61-6kc3ba6c.xn--p1ai
-growacc.xyz
-economical-oyster-a7e177.instawp.xyz
+# oimr 12/12/26 h
+netlify.app  # 2026-12-12
+pitonesferrite.com.ar  # 2026-12-12
+climbwest.com.au  # 2026-12-12
+belitlle.biz  # 2026-12-12
+fourstarinternational.biz  # 2026-12-12
+domodeclic.cc  # 2026-12-12
+alfadi.cl  # 2026-12-12
+it360.cl  # 2026-12-12
+online.passp0rt.click  # 2026-12-12
+updatenow.click  # 2026-12-12
+ifile.cloud  # 2026-12-12
+analytics.oneam.cloud  # 2026-12-12
+fromsmash.co  # 2026-12-12 download.us-east-1.fromsmash.co
+allprofessionalmovers.com  # 2026-12-12
+alpamorlogistica.com  # 2026-12-12
+cadiiik-136468712784-eu-central-1-an.s3.eu-central-1.amazonaws.com  # 2026-12-12
+s3.us-east-1.amazonaws.com  # 2026-12-12
+s3.us-west-2.amazonaws.com  # 2026-12-12
+area-clienti-aruba.auth-login-dashboard.com  # 2026-12-12
+authfactures.com  # 2026-12-12
+ovhcloud.authonsuccess.com  # 2026-12-12
+avsvmcloud.com  # 2026-12-12
+awsapprunner.com  # 2026-12-12
+baways.com  # 2026-12-12
+befitparadise.com  # 2026-12-12
+beyondtrust.com  # 2026-12-12
+auth.bitsstak.com  # 2026-12-12
+breakingpandora.com  # 2026-12-12
+btxkorea.com  # 2026-12-12
+budtenderpharmdispensary.com  # 2026-12-12
+canarytokens.com  # 2026-12-12
+chase.com  # 2026-12-12
+clientconnect91728.com  # 2026-12-12
+clinicafatima.com  # 2026-12-12
+cttseg.com  # 2026-12-12
+dakarsecurity.com  # 2026-12-12
+digitaloceanspaces.com  # 2026-12-12
+docworkspace.com  # 2026-12-12 wps shit
+api.elasticamail.com  # 2026-12-12
+evergreenfinacialsolution.com  # 2026-12-12
+fairviewstatutelaw.com  # 2026-12-12
+farmaciamorelli.com  # 2026-12-12
+flowcode.com  # 2026-12-12
+gaofulsieving.com  # 2026-12-12
+geotargetly.com  # 2026-12-12
+glamtex.com  # 2026-12-12
+storage.googleapis.com  # 2026-12-12
+helptocleanthis.com  # 2026-12-12
+helvador.com  # 2026-12-12
+homeglassrepairguys.com  # 2026-12-12
+huntleighe.com  # 2026-12-12 vocycgfvka.huntleighe.com
+ihavetech.com  # 2026-12-12
+labelbaladigcrelaoud.jdevcloud.com  # 2026-12-12
+jialeicn.com  # 2026-12-12
+latestelectronicsonline.com  # 2026-12-12
+lituiop.com  # 2026-12-12
+click.lttrck.com  # 2026-12-12
+go.lumibricks.com  # 2026-12-12
+maarifainvest.com  # 2026-12-12
+mailtrkhub.com  # 2026-12-12
+mbylnk.com  # 2026-12-12
+mediafire.com  # 2026-12-12
+jacarandas.monedra.com  # 2026-12-12
+espoitpocamesosteam7d9f7.myclickfunnels.com  # 2026-12-12
+web.opendrive.com  # 2026-12-12
+obh.ovnhe.com  # 2026-12-12
+email.notify.parcelpanel.com  # 2026-12-12
+file.pdfizersoft.com  # 2026-12-12
+hosted.phplist.com  # 2026-12-12
+portalserviceweb.com  # 2026-12-12 hypeservices.portalserviceweb.com
+postprocesser.com  # 2026-12-12
+prizes777.com  # 2026-12-12
+przmuhendislik.com  # 2026-12-12
+publuu.com  # 2026-12-12
+recentworkcode.com  # 2026-12-12
+santanagrey.com  # 2026-12-12
+securehostsite.com  # 2026-12-12
+safe.securesiteshield.com  # 2026-12-12
+arcacantabria-my.sharepoint.com  # 2026-12-12
+escuelaramonycajal-my.sharepoint.com  # 2026-12-12
+softonic.com  # 2026-12-12
+post.spmailt.com  # 2026-12-12
+sueua.com  # 2026-12-12
+sutergy.com  # 2026-12-12
+syncromsp.com  # 2026-12-12
+trullicasalina.com  # 2026-12-12
+trustcloudpay.com  # 2026-12-12 safe.trustcloudpay.com
+links.truthsocial.com  # 2026-12-12
+belly-thriller-chief-your.trycloudflare.com  # 2026-12-12
+director-cu-papua-our.trycloudflare.com  # 2026-12-12
+pretty-ebony-feeds-ericsson.trycloudflare.com  # 2026-12-12
+static-obligations-baths-carnival.trycloudflare.com  # 2026-12-12
+watches-omaha-partnerships-median.trycloudflare.com  # 2026-12-12
+vtiger.com  # 2026-12-12
+wiresguard.com  # 2026-12-12
+denissehernandez6.wixsite.com  # 2026-12-12
+wps.com  # 2026-12-12
+wtrck.com  # 2026-12-12
+register.xshield.com  # 2026-12-12
+account.renewals.courses  # 2026-12-12
+auth-ver1s.de  # 2026-12-12
+gesundsuppen.de  # 2026-12-12
+regalsozius.de  # 2026-12-12
+edgeone.dev  # 2026-12-12 wp-admin-user1-msvoicemail-chameleon.edgeone.dev/
+pub-efb5d5e7733742aaad2ede28eaa63491.r2.dev  # 2026-12-12
+workers.dev  # 2026-12-12
+authmanager.digital  # 2026-12-12
+captchadetect.digital  # 2026-12-12
+directaccessresolvenow.digital  # 2026-12-12
+protectzone.digital  # 2026-12-12
+email.sequentials.digital  # 2026-12-12
+de.apuestastenis.es  # 2026-12-12
+150-euro.eu  # 2026-12-12
+antreprenor.eu  # 2026-12-12
+is.gd  # 2026-12-12
+sina.ryzko.homes  # 2026-12-12
+ragntbe.cloudaccess.host  # 2026-12-12
+areasumup.sviluppo.host  # 2026-12-12
+iverteh.hr  # 2026-12-12
+securityprompt.icu  # 2026-12-12
+stopsoriasis.co.il  # 2026-12-12
+aruba-ufficiofatture.info  # 2026-12-12
+comunicazionistaff.info  # 2026-12-12
+#domini.comunicazionistaff.info  # 2026-12-12
+leoprice.info  # 2026-12-12
+access.magiclash.info  # 2026-12-12
+anydeesk.ink  # 2026-12-12
+appurl.io  # 2026-12-12
+ipfs.io  # 2026-12-12
+531c7fe952.nxcli.io  # 2026-12-12
+e4ff301fc2.nxcli.io  # 2026-12-12
+qrfy.io  # 2026-12-12
+smart-talk.io  # 2026-12-12
+systeme.io  # 2026-12-12
+fimargroups.it  # 2026-12-12
+lacornacchiavienbussando.it  # 2026-12-12
+page.link  # 2026-12-12
+opulent.living  # 2026-12-12
+od.lk  # 2026-12-12
+awstrack.me  # 2026-12-12 fv9bvq92.r.us-east-1.awstrack.me
+linkrjb.me  # 2026-12-12
+agenziaentrate.net  # 2026-12-12
+8784387438743-h7cnghf2c5acfvf8.z02.azurefd.net  # 2026-12-12
+daum.net  # 2026-12-12
+daumcdn.net  # 2026-12-12
+ad.doubleclick.net  # 2026-12-12
+adclick.g.doubleclick.net  # 2026-12-12
+gtly.net  # 2026-12-12
+ipv64.net  # 2026-12-12
+secureserver.net  # 2026-12-12
+ct.sendgrid.net  # 2026-12-12
+eniolapodergreenconsulting-rbg23.appwrite.network  # 2026-12-12
+vanillafinance.network  # 2026-12-12
+help.elgris.nl  # 2026-12-12
+api.gelukkigewinnaars.nl  # 2026-12-12
+sh-cp1.lax2.servername.online  # 2026-12-12
+s102.servername.online  # 2026-12-12
+ig-byd.org  # 2026-12-12
+lencr.org  # 2026-12-12
+scanned.page  # 2026-12-12
+hardgaz.pl  # 2026-12-12
+sptgroupspe.pro  # 2026-12-12
+startnow.quest  # 2026-12-12
+srv247888.hoster-test.ru  # 2026-12-12
+vgkh.ru  # 2026-12-12
+kaido.run  # 2026-12-12
+regul.rw  # 2026-12-12
+xsnixc.sbs  # 2026-12-12
+surge.sh  # 2026-12-12
+kundienst.22slides.site  # 2026-12-12
+cyon.site  # 2026-12-12 fojisemu.cyon.site
+eku-limburg.site  # 2026-12-12
+hyper-system-service.site  # 2026-12-12
+ing-areariservata.site  # 2026-12-12
+webhook.site  # 2026-12-12
+montgomerygroup.space  # 2026-12-12
+sssb.go.th  # 2026-12-12
+linkjar.to  # 2026-12-12
+silveris.co.uk  # 2026-12-12
+veepn.vip  # 2026-12-12
+personalise.vu  # 2026-12-12
+messaging.exchangers.world  # 2026-12-12
+xn--61-6kc3ba6c.xn--p1ai  # 2026-12-12
+growacc.xyz  # 2026-12-12
+economical-oyster-a7e177.instawp.xyz  # 2026-12-12
