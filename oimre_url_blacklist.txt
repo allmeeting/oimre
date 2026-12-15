@@ -1,4 +1,4 @@
-# oimr 12/12/26 h
+# oimr 15/12/26 o
 netlify.app  # 2026-12-12
 pitonesferrite.com.ar  # 2026-12-12
 climbwest.com.au  # 2026-12-12
@@ -36,6 +36,7 @@ clinicafatima.com  # 2026-12-12
 cttseg.com  # 2026-12-12
 dakarsecurity.com  # 2026-12-12
 digitaloceanspaces.com  # 2026-12-12
+snow-lll7.mkc1.digitaloceanspaces.com  # 2026-12-15
 docworkspace.com  # 2026-12-12 wps shit
 api.elasticamail.com  # 2026-12-12
 evergreenfinacialsolution.com  # 2026-12-12
@@ -51,6 +52,7 @@ helvador.com  # 2026-12-12
 homeglassrepairguys.com  # 2026-12-12
 huntleighe.com  # 2026-12-12 vocycgfvka.huntleighe.com
 ihavetech.com  # 2026-12-12
+drive.internxt.com  # 2026-12-15
 labelbaladigcrelaoud.jdevcloud.com  # 2026-12-12
 jialeicn.com  # 2026-12-12
 latestelectronicsonline.com  # 2026-12-12
