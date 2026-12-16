@@ -1,4 +1,4 @@
-# oimr 16/12/26 h
+# oimr 16/12/26 o
 netlify.app  # 2026-12-12
 pitonesferrite.com.ar  # 2026-12-12
 climbwest.com.au  # 2026-12-12
@@ -36,6 +36,7 @@ clientconnect91728.com  # 2026-12-12
 clinicafatima.com  # 2026-12-12
 cttseg.com  # 2026-12-12
 dakarsecurity.com  # 2026-12-12
+fineco.danivias.com  # 2026-12-16
 digitaloceanspaces.com  # 2026-12-12
 snow-lll7.mkc1.digitaloceanspaces.com  # 2026-12-15
 docworkspace.com  # 2026-12-12 wps shit
