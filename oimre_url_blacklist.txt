@@ -1,4 +1,4 @@
-# oimr 15/12/26 h
+# oimr 16/12/26 h
 netlify.app  # 2026-12-12
 pitonesferrite.com.ar  # 2026-12-12
 climbwest.com.au  # 2026-12-12
@@ -116,6 +116,7 @@ email.sequentials.digital  # 2026-12-12
 de.apuestastenis.es  # 2026-12-12
 150-euro.eu  # 2026-12-12
 antreprenor.eu  # 2026-12-12
+urlz.fr  # 2026-12-16
 is.gd  # 2026-12-12
 sina.ryzko.homes  # 2026-12-12
 ragntbe.cloudaccess.host  # 2026-12-12
