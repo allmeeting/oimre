@@ -194,6 +194,7 @@ kaido.run  # 2026-12-12
 regul.rw  # 2026-12-12
 hallo.jiaoyang677.sbs  # 2026-12-26
 xsnixc.sbs  # 2026-12-12
+zzszs.sbs  # 2026-12-27
 surge.sh  # 2026-12-12
 k8n8.shop  # 2026-12-26
 land.k8n8.shop  # 2026-12-26
